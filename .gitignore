@@ -1,0 +1,35 @@
+# Environments
+.venv/
+env/
+venv/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# 3D Models, Audio & Heavy Files
+*.blend
+*.blend1
+*.wav
+*.mp3
+*.zip
+*.pdb
+3dmodels/
+
+# Blender Application Files
+5.1/
+blenderkit/
+*.exe
+*.dll
+*.lib
+*.manifest
+*.cmd
+blender.shared/
+blender.crt/
+license/
+usd/
